@@ -1,0 +1,11 @@
+python-dotenv
+streamlit
+serpapi
+pandas
+langgraph
+langchain-core
+langchain-community
+langchain-huggingface
+wikipedia
+langchain
+httpx
